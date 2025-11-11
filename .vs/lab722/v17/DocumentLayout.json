@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u043F\u043A\\Desktop\\\u0443\u043D\u0456\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\\u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0456\u0437\u0430\u0446\u0456\u044F \u0456 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043B\u0430\u0431\u043E\u043B\u0430\u0442\u043E\u0440\u043D\u0430 3\\lab5.3\\lab722\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8ED3A229-4F1F-7715-0A56-29B8661E3458}|UnitTest722\\UnitTest722.vcxproj|C:\\Users\\\u043F\u043A\\Desktop\\\u0443\u043D\u0456\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\\u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0456\u0437\u0430\u0446\u0456\u044F \u0456 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043B\u0430\u0431\u043E\u043B\u0430\u0442\u043E\u0440\u043D\u0430 3\\lab5.3\\lab722\\UnitTest722\\UnitTest722.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8ED3A229-4F1F-7715-0A56-29B8661E3458}|UnitTest722\\UnitTest722.vcxproj|solutionrelative:UnitTest722\\UnitTest722.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4404ACFA-D7FE-4972-A259-3E54DA3868EB}|lab722\\lab722.vcxproj|C:\\Users\\\u043F\u043A\\Desktop\\\u0443\u043D\u0456\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\\u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0456\u0437\u0430\u0446\u0456\u044F \u0456 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043B\u0430\u0431\u043E\u043B\u0430\u0442\u043E\u0440\u043D\u0430 3\\lab5.3\\lab722\\lab722\\lab722.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4404ACFA-D7FE-4972-A259-3E54DA3868EB}|lab722\\lab722.vcxproj|solutionrelative:lab722\\lab722.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest722.cpp",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\\u0443\u043D\u0456\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\\u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0456\u0437\u0430\u0446\u0456\u044F \u0456 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043B\u0430\u0431\u043E\u043B\u0430\u0442\u043E\u0440\u043D\u0430 3\\lab5.3\\lab722\\UnitTest722\\UnitTest722.cpp",
+              "RelativeDocumentMoniker": "UnitTest722\\UnitTest722.cpp",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\\u0443\u043D\u0456\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\\u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0456\u0437\u0430\u0446\u0456\u044F \u0456 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043B\u0430\u0431\u043E\u043B\u0430\u0442\u043E\u0440\u043D\u0430 3\\lab5.3\\lab722\\UnitTest722\\UnitTest722.cpp",
+              "RelativeToolTip": "UnitTest722\\UnitTest722.cpp",
+              "ViewState": "AgIAADoAAAAAAAAAAADwv0kAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-10T15:43:33.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "lab722.cpp",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\\u0443\u043D\u0456\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\\u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0456\u0437\u0430\u0446\u0456\u044F \u0456 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043B\u0430\u0431\u043E\u043B\u0430\u0442\u043E\u0440\u043D\u0430 3\\lab5.3\\lab722\\lab722\\lab722.cpp",
+              "RelativeDocumentMoniker": "lab722\\lab722.cpp",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\\u0443\u043D\u0456\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\\u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0456\u0437\u0430\u0446\u0456\u044F \u0456 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043B\u0430\u0431\u043E\u043B\u0430\u0442\u043E\u0440\u043D\u0430 3\\lab5.3\\lab722\\lab722\\lab722.cpp",
+              "RelativeToolTip": "lab722\\lab722.cpp",
+              "ViewState": "AgIAADEAAAAAAAAAAADwv0QAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-10T12:18:57.759Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
